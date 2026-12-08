@@ -53,7 +53,7 @@ def E(b):
   elif p==2:t+=175+K[i]
   elif p==4:t-=175+K[i]
  return t
-T={};D=[0];B=30000
+T={};D=[0];B=40000
 class X(Exception):pass
 def H(b,e,d,a,l,q=0):
  D[0]+=1
@@ -104,7 +104,7 @@ def M(b,e,L):
   R.append(((a,tuple(c)),m))
  D[0]=0;t=R[0][1]
  try:
-  for d in range(1,11):
+  for d in range(1,12):
    u=t;w=-10**9;a=-10**9
    for v,m in R:
     n=b[:];Y(n,v);x=-H(n,-e,d-1,-10**9,-a)
